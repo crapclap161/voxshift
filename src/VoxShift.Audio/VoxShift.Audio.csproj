@@ -11,7 +11,7 @@
     <RootNamespace>VoxShift.Audio</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
+    <PackageReference Include="NAudio.Wasapi" Version="3.3.0" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\VoxShift.Core\VoxShift.Core.csproj" />
